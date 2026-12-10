@@ -1,167 +1,298 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Food-delivery-webapp</title>
-    <link rel="stylesheet" href="css\style.css">
+
+    <title>Eat Good - Food Ordering</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <header>
-        <div class="logo-header">
-            <h2 class="heading">Foodie</h2>
-        </div>
+    <!-- Navbar -->
+    <header class="navbar">
 
-        <input type="checkbox" id="hamberger" class="hamberger">
-        <label for="hamberger" class="mobile-menu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </label>
+        <a href="#home" class="logo">
+            Eat <span>Good</span>
+        </a>
 
-        <div class="mobile-nav">
+        <!-- Hamburger Button -->
+        <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="navMenu">
 
+            <svg class="menu-icon" id="menuIcon"
+                xmlns="http://www.w3.org/2000/svg"
+                width="28" height="28"
+                viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round">
+                <line x1="4" y1="6" x2="20" y2="6"/>
+                <line x1="4" y1="12" x2="20" y2="12"/>
+                <line x1="4" y1="18" x2="20" y2="18"/>
+            </svg>
 
-            <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#menu">Menu</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
-             </div>
-             <div class="c-button">
-                 <a href="#cart">Cart</a>
-            </div>
-        </div>
+            <svg class="close-icon" id="closeIcon"
+                xmlns="http://www.w3.org/2000/svg"
+                width="28" height="28"
+                viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+
+        </button>
+
+        <!-- Navigation Menu -->
+        <nav class="nav-menu" id="navMenu">
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-btn">
+
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="19" height="19"
+                    viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+
+                </svg>
+
+                Cart
+
+            </button>
+
+        </nav>
+
     </header>
 
 
-    <div id="home" class="hero-section">
-        <h1>Delicious Food Delivered To Your Door</h1>
-        <p>Our food ordering service makes it easy to explore delicious meals, order your favorite dishes, and get them
-            delivered straight to your doorstep. Enjoy a wide variety of cuisines, quick ordering, secure payments, and
-            convenient deliveryAll in one place</p>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
 
-        <a class="t-button" href="#menu">Order Now</a>
-        <div class="banner-image">
-            <img src="assets/images/banner-img.jpg" alt="banner-image" width=750px height=500px>
-        </div>
-    </div>
+        <div class="content">
 
-    <!-- Categories section -->
-    <section id="menu">
-        <div>
-            <div>Explore Our Categories</div>
+            <h1>Delicious Food Delivered To Your Door</h1>
 
-            <div>
-                <div>
-                    <img src="assets/images/burger.jpg" alt="catergory-burger" width=200px height=200px>
-                    <p>Burger</p>
-                </div>
-                <div>
-                    <img src="assets/images/Pizza.jpg" alt="catergory-pizza" width=200px height=200px>
-                    <p>Pizza</p>
-                </div>
-                <div>
-                    <img src="assets/images/biriyani.jpg" alt="catergory-biriyani" width=200px height=200px>
-                    <p>Biryani</p>
-                </div>
-                <div>
-                    <img src="assets/images/pasta.jpg" alt="catergory-pasta" width=200px height=200px>
-                    <p>Pasta</p>
-                </div>
-                <div>
-                    <img src="assets/images/desert.jpg" alt="catergory-dessert" width=200px height=200px>
-                    <p>Desserts</p>
-                </div>
-            </div>
+            <p>
+                Our food ordering service makes it easy to explore delicious meals,
+                order your favorite dishes, and get them delivered straight to your
+                doorstep. Enjoy a wide variety of cuisines, quick ordering, secure
+                payments, and convenient delivery.
+            </p>
 
-        </div>
-    </section>
-
-
-    <!-- our populor food -->
-
-    <section>
-        <div class="populor-food">
-            <h1>Our Popular Foods</h1>
-            <div class="food-items">
-                <div class="foods">
-                    <img src="assets/images/classic-burger.jpg" alt="classic burger" width="300" height="300" >
-                    <h5>Classic Burger</h5>
-                    <p>A timeless favorite made with a juicy, perfectly grilled beef patty, layered with fresh lettuce,
-                        ripe tomatoes, melted cheese, and crisp onions, all tucked inside a soft, toasted sesame bun.
-                        Finished with our signature sauce for the perfect balance of flavor in every bite!</p>
-                    <h6>Price:180</h6>
-                    <div>
-                        <button>Add Cart</button>
-                    </div>
-
-                </div>
-                <div class="foods">
-                    <img src="assets/images/chiken-pizza.jpg" alt="chiken pizza" width="300" height="300" >
-                    <h5>Chiken Pizza</h5>
-                    <p>Chicken pizza is a savory flatbread topped with tomato sauce, melted cheese, and seasoned pieces
-                        of chicken.</p>
-                    <h6>Price:300</h6>
-                    <div>
-                        <button>Add Cart</button>
-                    </div>
-                </div>
-
-                 <div class="foods">
-                    <img src="assets/images/chiken-biriyani.jpg" alt="Chiken Biriyani" width="300" height="300" >
-                    <h5>Chiken Biriyani</h5>
-                    <p>Chicken biryani is a popular, fragrant South Asian rice dish made by layering marinated, spiced chicken with long-grain basmati rice..</p>
-                    <h6>Price:250</h6>
-                    <div>
-                        <button>Add Cart</button>
-                    </div>
-                </div>
-                
-                 <div class="foods">
-                    <img src="assets/images/white-pasta.jpg" alt="White Sauce Pasta" width="300" height="300" >
-                    <h5>White Sauce Pasta</h5>
-                    <p>White sauce pasta is a rich, creamy Italian dish made by tossing boiled pasta in a velvety béchamel (white) sauce.</p>
-                    <h6>Price:350</h6>
-                    <div>
-                        <button>Add Cart</button>
-                    </div>
-                </div>
-
-                      <div class="foods">
-                    <img src="assets/images/french-fries.jpg" alt="White Sauce Pasta" width="300" height="300" >
-                    <h5>White Sauce Pasta</h5>
-                    <p>French Fries Pasta is a rich fusion comfort dish that pairs crispy, golden French fries with cooked pasta (such as penne or macaroni) tossed in a savory sauce</p>
-                    <h6>Price:120</h6>
-                    <div>
-                        <button>Add Cart</button>
-                    </div>
-                </div>
-
-                <div class="foods">
-                    <img src="assets/images/chocalate-cakes.jpg" alt="Chocolate Cake" width="300" height="300" >
-                    <h5>Chocolate Cake</h5>
-                    <p>A chocolate cake pastry is a soft, individual-sized slice of rich chocolate sponge layered with smooth chocolate cream or ganache.</p>
-                    <h6>Price:450</h6>
-                    <div>
-                        <button>Add Cart</button>
-                    </div>
-                </div>
-                
-
-
-            </div>
+            <a href="#menu" class="order-btn">Order Now</a>
 
         </div>
 
+        <div class="hero-image">
+
+            <img src="assets/images/banner-img.jpg"
+                alt="Delicious Food">
+
+        </div>
 
     </section>
 
 
+    <!-- Categories Section -->
+    <section class="categories" id="menu">
 
+        <h2 class="c-heading">Explore Our Categories</h2>
+
+        <div class="categories-container">
+
+            <div class="category-card-1">
+                <img src="assets/images/Burger.png" alt="Burger" width="400">
+                <h3>Burger</h3>
+            </div>
+
+            <div class="category-card-2">
+                <img src="assets/images/Pizza.png" alt="Pizza" width="400">
+                <h3>Pizza</h3>
+            </div>
+
+            <div class="category-card-2">
+                <img src="assets/images/Biriyani.png" alt="Biryani" width="400">
+                <h3>Biryani</h3>
+            </div>
+
+            <div class="category-card-4">
+                <img src="assets/images/Pasta.png" alt="Pasta" width="400">
+                <h3>Pasta</h3>
+            </div>
+
+            <div class="category-card-5">
+                <img src="assets/images/Desserts.png" alt="Desserts" width="400">
+                <h3>Desserts</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Popular Foods Section -->
+    <section class="popular-food">
+
+        <h2 class="f-heading">Our Popular Foods</h2>
+
+        <div class="food-container">
+
+            <!-- Food 1 -->
+            <div class="food-card">
+
+                <img src="assets/images/Classic Burger .png"
+                    alt="Classic Burger" width="400">
+
+                <div class="food-details">
+                    <h3>Classic Burger</h3>
+
+                    <p>
+                        A juicy grilled beef patty with cheese,
+                        fresh lettuce, tomatoes and creamy sauce.
+                    </p>
+
+                    <h4>Price: ₹80</h4>
+
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+
+
+            <!-- Food 2 -->
+            <div class="food-card">
+
+                <img src="assets/images/Chicken Pizza .png" width="400"
+                    alt="Chicken Pizza" width="400">
+
+                <div class="food-details">
+                    <h3>Chicken Pizza</h3>
+
+                    <p>
+                        Tender grilled chicken, mozzarella cheese,
+                        fresh vegetables and flavorful herbs.
+                    </p>
+
+                    <h4>Price: ₹120</h4>
+
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+
+
+            <!-- Food 3 -->
+            <div class="food-card">
+
+                <img src="assets/images/Chicken Biriyani.png"
+                    alt="Chicken Biryani" width="400">
+
+                <div class="food-details">
+                    <h3>Chicken Biryani</h3>
+
+                    <p>
+                        Perfectly cooked basmati rice, tender chicken
+                        and authentic spices.
+                    </p>
+
+                    <h4>Price: ₹180</h4>
+
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+
+
+            <!-- Food 4 -->
+            <div class="food-card">
+
+                <img src="assets/images/White Sauce Pasta.png"
+                    alt="White Sauce Pasta" width="400">
+
+                <div class="food-details">
+                    <h3>White Sauce Pasta</h3>
+
+                    <p>
+                        Creamy penne pasta tossed in a rich
+                        white cheese sauce with fresh herbs.
+                    </p>
+
+                    <h4>Price: ₹110</h4>
+
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+
+
+            <!-- Food 5 -->
+            <div class="food-card">
+
+                <img src="assets/images/French Fries (c).png"
+                    alt="French Fries" width="400">
+
+                <div class="food-details">
+                    <h3>French Fries</h3>
+
+                    <p>
+                        Crispy golden potato fries seasoned
+                        with salt and spices.
+                    </p>
+
+                    <h4>Price: ₹130</h4>
+
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+
+
+            <!-- Food 6 -->
+            <div class="food-card">
+
+                <img src="assets/images/Chocolate Cake.png"
+                    alt="Chocolate Cake" width="400">
+
+                <div class="food-details">
+                    <h3>Chocolate Cake</h3>
+
+                    <p>
+                        Rich moist chocolate cake topped
+                        with smooth creamy chocolate frosting.
+                    </p>
+
+                    <h4>Price: ₹90</h4>
+
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="js/script.js"></script>
 
 </body>
 
